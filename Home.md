@@ -8,8 +8,8 @@ Upgrade işlemi, mevcut paketinin kendisine yetmeyeceğini düşünen müşteril
 
       TAAHHÜTLÜ VE TAAHHÜTSÜZ MAĞAZALAR
 Kurumsal üyelik sisteminde her paketin taahhütlü ve taahhütsüz olmak üzere iki türü vardır. Bir yere ait taahhütlü paketin id sinin bir fazlası, o yerin taahhütsüz paketinin id sidir. Adından da anlaşılacağı üzere taahhütlü paketlerde kullanıcılar bir yıl boyunca mağazalarını kullanma sözü vererek, üyeliklerini daha ucuza kullanabilmektedirler. Taahhütlü paket sahibi üyelerimiz süre dolmadan üyeliklerini sonlandırmak istediklerinde,  kullandıkları indirimlerin toplamı, cayma bedeli olarak faturalarına yansıtılır. 
- 
-  MAlTA EMLAK MAĞAZALARI ÖZELLİKLERİ
+
+ 	MALTA MAĞAZALARININ GENEL ÖZELLİKLERİ
 
 Malta emlak mağazaları Türkiye'nin heryerinde ilan verebilirler, herhangi bir il sınırlaması yoktur. Ancak fiyatlandırma açısından Türkiye 4 ayrı bölgeye ayrılmıştır. Kullanıcılar default adreslerindeki ilin bulunduğu bölgeye göre malta paketlerini daha ucuz ya da daha pahalı bir fiyata satın alabilirler.
 Mlp emlak mağazalarına verilen ücretsiz güncelim malta emlak mağazalarına da verildiği için bu kullanıcılara hediye güncelim dopingi verilmez.
